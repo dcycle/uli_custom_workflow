@@ -4,14 +4,19 @@ namespace Drupal\uli_custom_workflow;
 
 use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\Core\StringTranslation\StringTranslationTrait;
+use Drupal\Core\StringTranslation\TranslationInterface;
 
 /**
  * Service representing this module.
  */
 class UliCustomWorkflow {
 
-  use StringTranslationTrait;
+  /**
+   * The string translation service.
+   *
+   * @var \Drupal\Core\StringTranslation\TranslationInterface
+   */
+  protected $stringTranslation;
 
   /**
    * Injected config.factory service.
@@ -103,6 +108,21 @@ class UliCustomWorkflow {
       ->getValue('untranslated_uli_authenticated_message');
     $this->configSet('untranslated_uli_anonymous_message', $anonymous);
     $this->configSet('untranslated_uli_authenticated_message', $authenticated);
+  }
+
+  /**
+   * Translates a string.
+   *
+   * @param string $string
+   *   The string to translate.
+   * @param array $args
+   *   Replacement arguments.
+   *
+   * @return \Drupal\Core\StringTranslation\TranslatableMarkup
+   *   The translated string.
+   */
+  protected function t($string, array $args = []) {
+    return new \Drupal\Core\StringTranslation\TranslatableMarkup($string, $args);
   }
 
 }
