@@ -14,7 +14,6 @@ use Drupal\uli_custom_workflow\Hook\UliCustomWorkflowHooks;
  */
 // @codingStandardsIgnoreStart
 function uli_custom_workflow() {
-  // @phpstan-ignore-next-line
   return \Drupal::service('uli_custom_workflow');
 }
 
