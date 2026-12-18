@@ -10,7 +10,6 @@ use Drupal\Core\StringTranslation\StringTranslationTrait;
  * Service representing this module.
  */
 class UliCustomWorkflow {
-
   use StringTranslationTrait;
 
   /**

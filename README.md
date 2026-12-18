@@ -1,4 +1,4 @@
-[![CircleCI](https://dl.circleci.com/status-badge/img/gh/dcycle/uli_custom_workflow/tree/1.x.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/dcycle/uli_custom_workflow/tree/1.x)
+[![GitHub Actions](https://github.com/dcycle/uli_custom_workflow/actions/workflows/config.yml/badge.svg)](../../actions/workflows/config.yml)
 
 ULI Custom Workflow
 =====
@@ -19,7 +19,7 @@ Local development
 
 If you install Docker on your computer:
 
-* you can set up a complete local development workspace by downloading this codebase and running `./scripts/deploy.sh 11` or `./scripts/deploy.sh 10`. You do not need a separate Drupal instance. `./scripts/uli.sh` will provide you with a login link to your environment.
+* you can set up a complete local development workspace by downloading this codebase and running `./scripts/deploy.sh 11` or `./scripts/deploy.sh 12`. You do not need a separate Drupal instance. `./scripts/uli.sh` will provide you with a login link to your environment.
 * you can destroy your local environment by running `./scripts/destroy.sh`.
 * you can run all tests by running `./scripts/ci.sh`; please make sure all tests before submitting a patch.
 
