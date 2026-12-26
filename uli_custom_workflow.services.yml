@@ -7,3 +7,7 @@ services:
   uli_custom_workflow:
     class: Drupal\uli_custom_workflow\UliCustomWorkflow
     arguments: ['@config.factory']
+
+  Drupal\uli_custom_workflow\Hook\UliCustomWorkflowHooks:
+    class: Drupal\uli_custom_workflow\Hook\UliCustomWorkflowHooks
+    autowire: true

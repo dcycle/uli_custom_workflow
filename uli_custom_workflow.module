@@ -6,21 +6,23 @@
  */
 
 use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Hook\Attribute\LegacyHook;
+use Drupal\uli_custom_workflow\Hook\UliCustomWorkflowHooks;
 
 /**
  * Handy wrapper around \Drupal::service('uli_custom_workflow').
  */
 // @codingStandardsIgnoreStart
 function uli_custom_workflow() {
-// @codingStandardsIgnoreEnd
   return \Drupal::service('uli_custom_workflow');
 }
 
 /**
  * Implements hook_form_alter().
  */
+#[LegacyHook]
 function uli_custom_workflow_form_alter(&$form, FormStateInterface $form_state, $form_id) {
-  uli_custom_workflow()->hookFormAlter($form, $form_state, $form_id);
+  \Drupal::service(UliCustomWorkflowHooks::class)->formAlter($form, $form_state, $form_id);
 }
 
 /**
